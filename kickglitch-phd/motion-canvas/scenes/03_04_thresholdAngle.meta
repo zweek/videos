@@ -1,0 +1,22 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "s",
+      "targetTime": 0.21400500178635218
+    },
+    {
+      "name": "determined by",
+      "targetTime": 4.214005001786353
+    },
+    {
+      "name": "translates",
+      "targetTime": 6.593157565846712
+    },
+    {
+      "name": "exact",
+      "targetTime": 11.072654702992299
+    }
+  ],
+  "seed": 1556051838
+}

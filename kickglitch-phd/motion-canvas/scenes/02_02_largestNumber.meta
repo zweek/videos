@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "that's the largest",
+      "targetTime": 1.0251465597037952
+    },
+    {
+      "name": "32-bit",
+      "targetTime": 5.259595803764271
+    },
+    {
+      "name": "up to 2.1 bil",
+      "targetTime": 7.015643319962975
+    }
+  ],
+  "seed": 4119368100
+}

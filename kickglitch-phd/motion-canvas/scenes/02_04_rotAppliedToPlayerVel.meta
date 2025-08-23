@@ -1,0 +1,26 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "same rotation",
+      "targetTime": 0.5669546436285097
+    },
+    {
+      "name": "velocity",
+      "targetTime": 2.4826437405774158
+    },
+    {
+      "name": "do need to check",
+      "targetTime": 4.0344795937091655
+    },
+    {
+      "name": "which direction",
+      "targetTime": 5.0344795937091655
+    },
+    {
+      "name": "in case you're confused",
+      "targetTime": 9.422384561311755
+    }
+  ],
+  "seed": 484638532
+}

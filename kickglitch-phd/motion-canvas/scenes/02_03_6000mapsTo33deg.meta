@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "6000",
+      "targetTime": 1.2658612311015123
+    },
+    {
+      "name": "maps to",
+      "targetTime": 1.9319525040680254
+    },
+    {
+      "name": "33",
+      "targetTime": 3.9048920665442495
+    }
+  ],
+  "seed": 551478423
+}

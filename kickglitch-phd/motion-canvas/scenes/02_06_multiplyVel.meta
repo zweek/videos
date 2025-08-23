@@ -1,0 +1,22 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "last step",
+      "targetTime": 0.07122361689644154
+    },
+    {
+      "name": "1.2",
+      "targetTime": 3.0889269455260813
+    },
+    {
+      "name": "20%",
+      "targetTime": 4.812467861444988
+    },
+    {
+      "name": "worth noting",
+      "targetTime": 6.553698847911005
+    }
+  ],
+  "seed": 2668615502
+}

@@ -1,0 +1,14 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "vector",
+      "targetTime": 1
+    },
+    {
+      "name": "rotator",
+      "targetTime": 2.375809935205184
+    }
+  ],
+  "seed": 3448577622
+}

@@ -1,0 +1,58 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "3 from the jump",
+      "targetTime": 2.384927690673767
+    },
+    {
+      "name": "20%",
+      "targetTime": 5.229420131278518
+    },
+    {
+      "name": "another 3",
+      "targetTime": 7.907605876418907
+    },
+    {
+      "name": "25",
+      "targetTime": 13.35894564062041
+    },
+    {
+      "name": "a kg",
+      "targetTime": 15.187991728508942
+    },
+    {
+      "name": "13kmh",
+      "targetTime": 17.38445475101698
+    },
+    {
+      "name": "but",
+      "targetTime": 19.277273614896934
+    },
+    {
+      "name": "22",
+      "targetTime": 20.18745582282834
+    },
+    {
+      "name": "12.7",
+      "targetTime": 23.28745582282834
+    },
+    {
+      "name": "generally",
+      "targetTime": 24.75942828981545
+    },
+    {
+      "name": "higher",
+      "targetTime": 26.097086926020026
+    },
+    {
+      "name": "outgoing speed",
+      "targetTime": 28.492204735502195
+    },
+    {
+      "name": "increase",
+      "targetTime": 30.289414912349148
+    }
+  ],
+  "seed": 2442597386
+}

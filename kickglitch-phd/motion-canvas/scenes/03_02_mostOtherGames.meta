@@ -1,0 +1,30 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "making contact",
+      "targetTime": 1.1494972809516113
+    },
+    {
+      "name": "lose speed",
+      "targetTime": 3.637045725023662
+    },
+    {
+      "name": "however much",
+      "targetTime": 5.254507874342785
+    },
+    {
+      "name": "lost",
+      "targetTime": 7.699856255622711
+    },
+    {
+      "name": "mirror's edge",
+      "targetTime": 9.232084458111686
+    },
+    {
+      "name": "rotates",
+      "targetTime": 11.61272039951933
+    }
+  ],
+  "seed": 507805802
+}
