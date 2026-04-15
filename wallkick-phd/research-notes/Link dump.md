@@ -1,8 +1,3 @@
----
-image: https://images.unsplash.com/photo-1565462905102-140e712045aa?q=80&w=1469&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-tags:
-  - wallkick-phd/research
----
 Old tutorials
 [Bry Movement tut 1](https://www.youtube.com/watch?v=ZdpKIbg9eaY)
 - 3 frame window

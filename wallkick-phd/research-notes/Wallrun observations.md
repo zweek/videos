@@ -1,8 +1,3 @@
----
-image: "[[Pasted image 20250904141038.png]]"
-tags:
-  - wallkick-phd/research
----
 # Wallclimb
 - if forward input
 - camera 45 degrees into wall
@@ -15,7 +10,7 @@ Wallrunning from low speed approaches this speed with a log type curve ish
 Most of these curves have a point where they abruptly deviate from the initial acceleration curve.
 Hypothesis: The wallrun speed dotted with the vertical look direction vector creates a new threshold speed that, once reached, switches from the regular accel curve to getting the speed towards a new wallrun speed, also dependant on the vertical look direction
 The inflection point is NOT equal to the wallrun speed the game tries to get you to
-![[Pasted image 20250904141038.png]]
+![](https://raw.githubusercontent.com/zweek/videos/main/wallkick-phd/research-notes/attachments/Pasted%20image%2020250904141038.png)
 Start from 0 velocity, double jump start wallrun with varying vertical look directions
 ```c
 
@@ -33,7 +28,7 @@ if (Length2D(vel) > accelThreshold) {
 ```
 
 
-![[Pasted image 20250904141407.png]]
+![](https://raw.githubusercontent.com/zweek/videos/main/wallkick-phd/research-notes/attachments/Pasted%20image%2020250904141038.png)
 i don't know what's going on here
 
 ### Wall friction
@@ -72,5 +67,5 @@ void Wallrun(vec3 vel) {
 }
 ```
 
-![[Pasted image 20251006114732.png]]
+![](https://raw.githubusercontent.com/zweek/videos/main/wallkick-phd/research-notes/attachments/Pasted%20image%2020251006114732.png)
 After *1 second*, the slope of the vertical velocity shows this bump.

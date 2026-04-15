@@ -1,10 +1,3 @@
----
-image: https://plus.unsplash.com/premium_photo-1724800663657-3e57bf4f622c?q=80&w=726&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
-tags:
-  - wallkick-phd/research
-priority: 1
----
-
 A typical wallkick can be split into 3 different parts
 
 1. Immediate wall contact
