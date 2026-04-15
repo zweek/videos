@@ -1,0 +1,26 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "wallrun",
+      "targetTime": 0.9783507319125342
+    },
+    {
+      "name": "range",
+      "targetTime": 4.087522439672019
+    },
+    {
+      "name": "four",
+      "targetTime": 8.573514610911657
+    },
+    {
+      "name": "angle ranges",
+      "targetTime": 9.901453160393615
+    },
+    {
+      "name": "90 degrees",
+      "targetTime": 12.13680603717623
+    }
+  ],
+  "seed": 9278503
+}

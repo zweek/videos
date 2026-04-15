@@ -1,0 +1,34 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "speedgain",
+      "targetTime": 0
+    },
+    {
+      "name": "parameters",
+      "targetTime": 2.8511432654519475
+    },
+    {
+      "name": "timing",
+      "targetTime": 6.643908538763845
+    },
+    {
+      "name": "angle",
+      "targetTime": 9.890961057520544
+    },
+    {
+      "name": "lookdir",
+      "targetTime": 11.351071811361201
+    },
+    {
+      "name": "inspeed",
+      "targetTime": 17.40158985351912
+    },
+    {
+      "name": "inputdir",
+      "targetTime": 18.658395855662743
+    }
+  ],
+  "seed": 3527048603
+}

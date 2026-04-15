@@ -1,0 +1,54 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "imp",
+      "targetTime": 1.8
+    },
+    {
+      "name": "only thing",
+      "targetTime": 5.14935691318328
+    },
+    {
+      "name": "how big",
+      "targetTime": 6.791907824222937
+    },
+    {
+      "name": "AND",
+      "targetTime": 9.034172918899607
+    },
+    {
+      "name": "dot product",
+      "targetTime": 10.32675353089772
+    },
+    {
+      "name": "returns",
+      "targetTime": 13.405801725072992
+    },
+    {
+      "name": "though",
+      "targetTime": 17.79767982901481
+    },
+    {
+      "name": "negative",
+      "targetTime": 19.99835240240172
+    },
+    {
+      "name": "flip",
+      "targetTime": 21.44429145437263
+    },
+    {
+      "name": "impulsevec",
+      "targetTime": 22.44429145437263
+    },
+    {
+      "name": "point",
+      "targetTime": 23.322358685933757
+    },
+    {
+      "name": "this line",
+      "targetTime": 26.52740613200941
+    }
+  ],
+  "seed": 1019483627
+}

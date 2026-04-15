@@ -1,0 +1,30 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "vary only that",
+      "targetTime": 1.7193997856377279
+    },
+    {
+      "name": "inspeed",
+      "targetTime": 3.6361379063951413
+    },
+    {
+      "name": "lookdir",
+      "targetTime": 4.636137906395142
+    },
+    {
+      "name": "inputdir",
+      "targetTime": 5.394180461929039
+    },
+    {
+      "name": "fixed value",
+      "targetTime": 6.254589628583212
+    },
+    {
+      "name": "vice versa",
+      "targetTime": 7.7337712952748685
+    }
+  ],
+  "seed": 2179321032
+}

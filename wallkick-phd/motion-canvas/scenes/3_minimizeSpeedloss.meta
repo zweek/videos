@@ -1,0 +1,34 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "each",
+      "targetTime": 1.7655689532930459
+    },
+    {
+      "name": "in angle",
+      "targetTime": 3.449950010437915
+    },
+    {
+      "name": "timing",
+      "targetTime": 6.487859866872872
+    },
+    {
+      "name": "first frame",
+      "targetTime": 8.590363358111007
+    },
+    {
+      "name": "wall fric",
+      "targetTime": 9.915000115785059
+    },
+    {
+      "name": "input dir",
+      "targetTime": 11.923233761178873
+    },
+    {
+      "name": "max",
+      "targetTime": 12.923233761178873
+    }
+  ],
+  "seed": 863708486
+}

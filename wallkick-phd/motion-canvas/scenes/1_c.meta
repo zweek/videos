@@ -1,0 +1,14 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "look",
+      "targetTime": 1.028274490919776
+    },
+    {
+      "name": "input",
+      "targetTime": 2.028274490919776
+    }
+  ],
+  "seed": 4121539448
+}

@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "dot",
+      "targetTime": 0.7
+    },
+    {
+      "name": "lengths",
+      "targetTime": 2.7005270316964096
+    },
+    {
+      "name": "arccos",
+      "targetTime": 3.7005270316964096
+    }
+  ],
+  "seed": 2317042030
+}

@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "redir",
+      "targetTime": 3
+    },
+    {
+      "name": "lose speed",
+      "targetTime": 4.277498761703239
+    },
+    {
+      "name": "angle",
+      "targetTime": 5.277498761703239
+    }
+  ],
+  "seed": 3075971371
+}

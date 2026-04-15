@@ -1,0 +1,174 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "205u",
+      "targetTime": 1.5
+    },
+    {
+      "name": "this way",
+      "targetTime": 4.314217953884832
+    },
+    {
+      "name": "three vectors",
+      "targetTime": 5.314217953884832
+    },
+    {
+      "name": "away",
+      "targetTime": 6.314217953884832
+    },
+    {
+      "name": "forward",
+      "targetTime": 7.314217953884832
+    },
+    {
+      "name": "inward",
+      "targetTime": 8.314217953884832
+    },
+    {
+      "name": "big question",
+      "targetTime": 9.314217953884832
+    },
+    {
+      "name": "step by step",
+      "targetTime": 10.314217953884832
+    },
+    {
+      "name": "205u 2",
+      "targetTime": 11.314217953884832
+    },
+    {
+      "name": "check off",
+      "targetTime": 12.314217953884832
+    },
+    {
+      "name": "forward impulse",
+      "targetTime": 13.314217953884832
+    },
+    {
+      "name": "we know",
+      "targetTime": 14.314217953884832
+    },
+    {
+      "name": "tempting",
+      "targetTime": 15.314217953884832
+    },
+    {
+      "name": "scale wishdir",
+      "targetTime": 16.31421795388483
+    },
+    {
+      "name": "slap",
+      "targetTime": 17.31421795388483
+    },
+    {
+      "name": "same sine wave",
+      "targetTime": 18.31421795388483
+    },
+    {
+      "name": "but this",
+      "targetTime": 19.31421795388483
+    },
+    {
+      "name": "flatten down",
+      "targetTime": 23.81421795388483
+    },
+    {
+      "name": "naive approach",
+      "targetTime": 27.81421795388483
+    },
+    {
+      "name": "take x",
+      "targetTime": 28.81421795388483
+    },
+    {
+      "name": "x to 0",
+      "targetTime": 29.81421795388483
+    },
+    {
+      "name": "direction",
+      "targetTime": 30.614217953884832
+    },
+    {
+      "name": "offscreen change 1",
+      "targetTime": 30.614217953884832
+    },
+    {
+      "name": "wall normal",
+      "targetTime": 30.614217953884832
+    },
+    {
+      "name": "offscreen change 2",
+      "targetTime": 31.614217953884832
+    },
+    {
+      "name": "dot",
+      "targetTime": 31.614217953884832
+    },
+    {
+      "name": "flip",
+      "targetTime": 34.314217953884835
+    },
+    {
+      "name": "multiply",
+      "targetTime": 35.314217953884835
+    },
+    {
+      "name": "vector add",
+      "targetTime": 36.01421795388484
+    },
+    {
+      "name": "parallel",
+      "targetTime": 37.01421795388484
+    },
+    {
+      "name": "forward speed",
+      "targetTime": 38.01421795388484
+    },
+    {
+      "name": "inward component",
+      "targetTime": 38.71421795388484
+    },
+    {
+      "name": "use wall norm",
+      "targetTime": 39.71421795388484
+    },
+    {
+      "name": "scale to inspeed",
+      "targetTime": 40.71421795388484
+    },
+    {
+      "name": "172",
+      "targetTime": 41.71421795388484
+    },
+    {
+      "name": "mult by wishdotwall",
+      "targetTime": 42.71421795388484
+    },
+    {
+      "name": "this alone",
+      "targetTime": 43.414217953884844
+    },
+    {
+      "name": "stretches",
+      "targetTime": 44.414217953884844
+    },
+    {
+      "name": "if we make sure",
+      "targetTime": 45.414217953884844
+    },
+    {
+      "name": "wishdir points into wall",
+      "targetTime": 46.414217953884844
+    },
+    {
+      "name": "outer half",
+      "targetTime": 47.414217953884844
+    },
+    {
+      "name": "clipped to 0",
+      "targetTime": 48.414217953884844
+    }
+  ],
+  "seed": 13747073
+}

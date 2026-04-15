@@ -1,0 +1,22 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "s",
+      "targetTime": 0.09112032972546838
+    },
+    {
+      "name": "sideways",
+      "targetTime": 2.0911203297254684
+    },
+    {
+      "name": "smaller",
+      "targetTime": 2.891120329725468
+    },
+    {
+      "name": "smoler",
+      "targetTime": 5.523545855652973
+    }
+  ],
+  "seed": 1858612731
+}

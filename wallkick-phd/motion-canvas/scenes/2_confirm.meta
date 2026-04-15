@@ -1,0 +1,30 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "initial",
+      "targetTime": 2.0078789514235287
+    },
+    {
+      "name": "prop",
+      "targetTime": 4.029028818147495
+    },
+    {
+      "name": "angle",
+      "targetTime": 5.029028818147495
+    },
+    {
+      "name": "inspeed",
+      "targetTime": 6.029028818147495
+    },
+    {
+      "name": "lookdir",
+      "targetTime": 7.029028818147495
+    },
+    {
+      "name": "no effect",
+      "targetTime": 8.429028818147495
+    }
+  ],
+  "seed": 227849892
+}

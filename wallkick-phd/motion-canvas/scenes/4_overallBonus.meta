@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "bonus",
+      "targetTime": 0.3494790755278107
+    },
+    {
+      "name": "decreases",
+      "targetTime": 1.4606769631957506
+    },
+    {
+      "name": "as",
+      "targetTime": 2.810156038723561
+    }
+  ],
+  "seed": 256870156
+}
