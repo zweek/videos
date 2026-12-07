@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "all we need to do",
+      "targetTime": 4.95798529554585
+    },
+    {
+      "name": "look at the frames",
+      "targetTime": 6.170342720199859
+    },
+    {
+      "name": "as the framerate decreases",
+      "targetTime": 15.883738322543804
+    },
+    {
+      "name": "player's reach",
+      "targetTime": 20.520152680976583
+    },
+    {
+      "name": "discard",
+      "targetTime": 21.520152680976583
+    },
+    {
+      "name": "remember",
+      "targetTime": 23.224306642842212
+    },
+    {
+      "name": "threshold1",
+      "targetTime": 25.622322652369487
+    },
+    {
+      "name": "at the thresholds",
+      "targetTime": 26.044821212861013
+    },
+    {
+      "name": "one frame back",
+      "targetTime": 28.38823692510997
+    },
+    {
+      "name": "particularly interesting",
+      "targetTime": 36.037366660798824
+    },
+    {
+      "name": "threshold2",
+      "targetTime": 37.65114954454872
+    },
+    {
+      "name": "threshold3",
+      "targetTime": 38.25644207955928
+    },
+    {
+      "name": "lose one",
+      "targetTime": 41.74413704302499
+    },
+    {
+      "name": "get one back",
+      "targetTime": 44.7349317179804
+    }
+  ],
+  "seed": 598171057
+}

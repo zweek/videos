@@ -1,0 +1,26 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "now mirrors",
+      "targetTime": 2.0339178210200144
+    },
+    {
+      "name": "extended",
+      "targetTime": 5.9994526780759
+    },
+    {
+      "name": "first reaches",
+      "targetTime": 7.584055892086607
+    },
+    {
+      "name": "only traveled",
+      "targetTime": 9.084055892086607
+    },
+    {
+      "name": "stays in range",
+      "targetTime": 13.776724484153863
+    }
+  ],
+  "seed": 356666482
+}

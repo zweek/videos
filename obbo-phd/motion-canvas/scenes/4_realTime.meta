@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "reach 2000",
+      "targetTime": 2.5990667323110737
+    },
+    {
+      "name": "by corresponding",
+      "targetTime": 3.9967870639094745
+    },
+    {
+      "name": "plot those values",
+      "targetTime": 5.910513890490483
+    }
+  ],
+  "seed": 2159185831
+}

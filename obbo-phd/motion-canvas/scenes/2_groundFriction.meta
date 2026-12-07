@@ -1,0 +1,30 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "ground friction",
+      "targetTime": 0.7311642275110731
+    },
+    {
+      "name": "which scales down",
+      "targetTime": 1.7311642275110732
+    },
+    {
+      "name": "fixed friction value",
+      "targetTime": 4.001559816490662
+    },
+    {
+      "name": "typically 4",
+      "targetTime": 5.644490136325597
+    },
+    {
+      "name": "multiplied by frametime",
+      "targetTime": 6.631558560442973
+    },
+    {
+      "name": "consistent",
+      "targetTime": 8.382510924990658
+    }
+  ],
+  "seed": 92768226
+}

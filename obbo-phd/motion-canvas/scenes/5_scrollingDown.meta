@@ -1,0 +1,66 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "scrolling down",
+      "targetTime": 0.7285442797415429
+    },
+    {
+      "name": "section that added",
+      "targetTime": 3.764309037759716
+    },
+    {
+      "name": "introduces frametime",
+      "targetTime": 6.818283218914399
+    },
+    {
+      "name": "this is actual fix",
+      "targetTime": 10.70613580694812
+    },
+    {
+      "name": "effect from before",
+      "targetTime": 15.215926945649784
+    },
+    {
+      "name": "value added",
+      "targetTime": 18.086112242028353
+    },
+    {
+      "name": "each frame",
+      "targetTime": 19.34349099166145
+    },
+    {
+      "name": "more frames",
+      "targetTime": 21.335687181578557
+    },
+    {
+      "name": "multiplying by frametime",
+      "targetTime": 24.91617765637131
+    },
+    {
+      "name": "equiv to dividing",
+      "targetTime": 26.712826167140424
+    },
+    {
+      "name": "accel consistent",
+      "targetTime": 29.778368474206243
+    },
+    {
+      "name": "right below",
+      "targetTime": 34.105097689343786
+    },
+    {
+      "name": "moving slower than player",
+      "targetTime": 37.504810593828914
+    },
+    {
+      "name": "and below that",
+      "targetTime": 42.87614298834755
+    },
+    {
+      "name": "only done",
+      "targetTime": 46.37534550080623
+    }
+  ],
+  "seed": 2130755155
+}

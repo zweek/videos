@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "number of frames",
+      "targetTime": 1.1786375355387122
+    },
+    {
+      "name": "after all",
+      "targetTime": 8.318589197269768
+    },
+    {
+      "name": "it takes",
+      "targetTime": 14.048559290030704
+    }
+  ],
+  "seed": 145012688
+}

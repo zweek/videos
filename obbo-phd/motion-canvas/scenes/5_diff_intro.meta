@@ -1,0 +1,50 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "two strings",
+      "targetTime": 0.565635405930865
+    },
+    {
+      "name": "files",
+      "targetTime": 2.446855397838603
+    },
+    {
+      "name": "longest common substrings",
+      "targetTime": 4.097945818825531
+    },
+    {
+      "name": "ignoring",
+      "targetTime": 6.770337258283293
+    },
+    {
+      "name": "leftover",
+      "targetTime": 10.075829140445277
+    },
+    {
+      "name": "added",
+      "targetTime": 16.687313630225383
+    },
+    {
+      "name": "removed",
+      "targetTime": 20.431544118049583
+    },
+    {
+      "name": "next to eachother",
+      "targetTime": 22.748844463058916
+    },
+    {
+      "name": "visualized",
+      "targetTime": 25.253866146552898
+    },
+    {
+      "name": "substitution",
+      "targetTime": 26.253866146552898
+    },
+    {
+      "name": "we apply",
+      "targetTime": 28.068771948003132
+    }
+  ],
+  "seed": 613862707
+}

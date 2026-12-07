@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "box traces",
+      "targetTime": 2.8856993896383294
+    },
+    {
+      "name": "dividing",
+      "targetTime": 5.933925968750637
+    },
+    {
+      "name": "each",
+      "targetTime": 11.556768972392895
+    },
+    {
+      "name": "that line",
+      "targetTime": 18.357327147643737
+    },
+    {
+      "name": "until",
+      "targetTime": 24.14479972272983
+    },
+    {
+      "name": "2000u",
+      "targetTime": 27.109830785066464
+    },
+    {
+      "name": "instantly",
+      "targetTime": 31.349607631013047
+    },
+    {
+      "name": "exactly the distance",
+      "targetTime": 32.94172244343879
+    },
+    {
+      "name": "and this process",
+      "targetTime": 35.69516189290989
+    },
+    {
+      "name": "line grows",
+      "targetTime": 40.056990179368576
+    },
+    {
+      "name": "last frame",
+      "targetTime": 44.83319279697796
+    },
+    {
+      "name": "thrown out",
+      "targetTime": 46.246397869846255
+    },
+    {
+      "name": "cutoff",
+      "targetTime": 51.5919867819832
+    },
+    {
+      "name": "with this same vis",
+      "targetTime": 54.67878210467245
+    }
+  ],
+  "seed": 3151598175
+}

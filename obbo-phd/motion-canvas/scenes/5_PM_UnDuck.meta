@@ -1,0 +1,14 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "moves player up",
+      "targetTime": 1.4990425298373697
+    },
+    {
+      "name": "18u",
+      "targetTime": 2.994941714845566
+    }
+  ],
+  "seed": 603938727
+}

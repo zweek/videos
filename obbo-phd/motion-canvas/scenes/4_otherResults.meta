@@ -1,0 +1,34 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "plot other",
+      "targetTime": 2.51245457580332
+    },
+    {
+      "name": "real time",
+      "targetTime": 5.411595805742107
+    },
+    {
+      "name": "effective distance",
+      "targetTime": 8.230240299258009
+    },
+    {
+      "name": "spikes",
+      "targetTime": 12.68238988873986
+    },
+    {
+      "name": "number of frames",
+      "targetTime": 15.49101504075553
+    },
+    {
+      "name": "transitions",
+      "targetTime": 17.9007026706702
+    },
+    {
+      "name": "best way to vis",
+      "targetTime": 20.84324745332713
+    }
+  ],
+  "seed": 1681618981
+}

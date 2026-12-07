@@ -1,0 +1,46 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "first covers distance",
+      "targetTime": 2.0453417847696946
+    },
+    {
+      "name": "after which",
+      "targetTime": 4.951745737386456
+    },
+    {
+      "name": "exits reach",
+      "targetTime": 8.187983226324157
+    },
+    {
+      "name": "perfect",
+      "targetTime": 9.775021168339316
+    },
+    {
+      "name": "line traces",
+      "targetTime": 11.775021168339316
+    },
+    {
+      "name": "completely within",
+      "targetTime": 14.711382437377972
+    },
+    {
+      "name": "defined as",
+      "targetTime": 17.78323041374786
+    },
+    {
+      "name": "radius of",
+      "targetTime": 18.78323041374786
+    },
+    {
+      "name": "how long is this line",
+      "targetTime": 21.25025703254785
+    },
+    {
+      "name": "accels along",
+      "targetTime": 23.25025703254785
+    }
+  ],
+  "seed": 2781511972
+}

@@ -1,0 +1,22 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "very slightly",
+      "targetTime": 2.5010660435250474
+    },
+    {
+      "name": "at lower framerates",
+      "targetTime": 5.2505271837597824
+    },
+    {
+      "name": "same behavior",
+      "targetTime": 6.808644719859605
+    },
+    {
+      "name": "distance",
+      "targetTime": 8.619384596052042
+    }
+  ],
+  "seed": 4263968009
+}

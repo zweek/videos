@@ -1,0 +1,22 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "exceeds",
+      "targetTime": 0.8
+    },
+    {
+      "name": "clipped",
+      "targetTime": 2.664610111396744
+    },
+    {
+      "name": "set player",
+      "targetTime": 4.79259629802025
+    },
+    {
+      "name": "equal",
+      "targetTime": 6.7409961648823735
+    }
+  ],
+  "seed": 1964132196
+}

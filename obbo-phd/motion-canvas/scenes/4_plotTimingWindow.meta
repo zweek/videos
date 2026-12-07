@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "if we",
+      "targetTime": 0.7409774311225871
+    },
+    {
+      "name": "instead",
+      "targetTime": 5.922430769429467
+    },
+    {
+      "name": "timing window",
+      "targetTime": 8.50068995807407
+    },
+    {
+      "name": "another inconsistency",
+      "targetTime": 11.688437221779482
+    },
+    {
+      "name": "not possible",
+      "targetTime": 14.645568999379355
+    },
+    {
+      "name": "51-49",
+      "targetTime": 15.474374391146327
+    },
+    {
+      "name": "possible",
+      "targetTime": 17.656229886291765
+    },
+    {
+      "name": "48-46",
+      "targetTime": 18.656684305438134
+    }
+  ],
+  "seed": 1525340312
+}
