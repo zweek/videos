@@ -18,10 +18,13 @@
 ## Special thanks
 - Muty
 - executλble
+
 for helping me with HLAE to get the fancy demo recordings
 
 - Chill Spirit
+
 for the Thumbnail idea
 
 - CrystFish
+
 for the Chinese Subtitles
